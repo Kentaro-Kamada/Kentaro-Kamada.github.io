@@ -4,6 +4,13 @@ title: "Research"
 
 ## Peer-Reviewed Papers
 
+鎌田健太郎，2026，「大学在学初期の生活時間はどう変化してきたのか——1991–2016年の平日・休日における行動パターンの構造分析」『教育学研究』93(4): （2026年12月刊行予定）．  
+[{{< bi file-earmark-pdf>}} appendix](https://researchmap.jp/kamaken/published_papers/55559571/attachment_file.pdf){.btn .btn-outline-primary .btn-sm}
+[{{< bi code-square >}} replication](https://github.com/Kentaro-Kamada/replic-2026-JJER){.btn .btn-outline-primary .btn-sm}
+
+
+----
+
 有田伸・石田賢示・田中慶子・鎌田健太郎，2026，「パネル調査における紙からウェブへの調査モード転換の課題と対応策」『社会と調査』37: 59-64．
 
 -----

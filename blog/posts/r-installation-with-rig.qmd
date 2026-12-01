@@ -1,7 +1,8 @@
 ---
 title: "バージョンを指定したRのインストール"
 date: 2024-04-30
-categories: [R]
+date-modified: 2026-12-01
+categories: [R, Setup]
 ---
 
 
@@ -19,13 +20,12 @@ categories: [R]
 
 ## 使ってみる
 
-[github](https://github.com/r-lib/rig)を見ながらインストール。
+<https://rig.r-lib.org/install.html>を見ながらインストール。
 
 まずはrigをhomebrewからインストール
 
 ```sh
-brew tap r-lib/rig
-brew install --cask rig 
+brew install r-rig 
 ```
 
 次に、rigを使ってインストールしたいRのバージョンを指定してインストール
